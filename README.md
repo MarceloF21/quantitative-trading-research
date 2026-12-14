@@ -78,7 +78,7 @@ pip install -r requirements-dev.txt
 ruff check . && pytest
 ```
 
-The 20 tests check:
+The 20 tests in the linked source snapshot check:
 - Exact trade P&L.
 - Costs on both sides.
 - Stop-loss fills (including gaps) and take-profit.
@@ -87,7 +87,7 @@ The 20 tests check:
 - The metric formulas.
 - Full command-line runs.
 
-GitHub Actions runs them on Python 3.10, 3.12 and 3.13.
+The archived implementation includes a workflow for Python 3.10, 3.12 and 3.13. This repository currently hosts the report.
 
 ## Project structure
 
