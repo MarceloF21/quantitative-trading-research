@@ -4,7 +4,7 @@
 
 Could four trading rules improve on holding an S&P 500 ETF? In this historical sample, **SPY earned more than every strategy**. MACD and momentum had smaller drawdowns, but both spent substantial time in cash. Across 31,864 out-of-sample predictions, a random forest also failed to beat a rule that always predicted an up day.
 
-[Portfolio](https://github.com/MarceloF21) · [Backtest engine](https://github.com/MarceloF21/job-search-quant/blob/b0a8a986aca8738ef85dfeccc84ce2f8118e2648/quant_trading_platform/backtest.py) · [Model and signals](https://github.com/MarceloF21/job-search-quant/blob/b0a8a986aca8738ef85dfeccc84ce2f8118e2648/quant_trading_platform/strategies.py) · [Tests](https://github.com/MarceloF21/job-search-quant/tree/b0a8a986aca8738ef85dfeccc84ce2f8118e2648/tests) · [Original study](https://github.com/MarceloF21/job-search-quant/tree/b0a8a986aca8738ef85dfeccc84ce2f8118e2648)
+[Portfolio](https://github.com/MarceloF21) · [Backtest engine](quant_trading_platform/backtest.py) · [Model and signals](quant_trading_platform/strategies.py) · [Tests](tests) · [Validation workflow](.github/workflows/ci.yml)
 
 ## Historical results · January 2016 – November 2026
 
@@ -24,7 +24,7 @@ All figures are after 5 bps trading costs per side, on 2,728 trading days of spl
 2. **The machine-learning model did not beat the baseline in this sample.** Out of sample, it called the next day's direction correctly **51.7%** of the time across 31,864 predictions. Always guessing "up" scores **53.1%**. Its returns come from being partly invested, not from forecasting skill.
 3. **Equal-weight buy-and-hold (33.5% a year) is inflated by hindsight.** The 14 tickers include NVDA, picked after its rise. That selection bias applies to every strategy here, which is why SPY is the fairer benchmark.
 
-![Backtest dashboard](https://raw.githubusercontent.com/MarceloF21/job-search-quant/b0a8a986aca8738ef85dfeccc84ce2f8118e2648/docs/images/dashboard.png)
+![Backtest dashboard](docs/images/dashboard.png)
 
 ## How the backtest works
 
@@ -54,7 +54,7 @@ All strategies also use the stop-loss and take-profit above.
 
 ## Quick start
 
-[Download the exact source and test suite](https://github.com/MarceloF21/job-search-quant/archive/b0a8a986aca8738ef85dfeccc84ce2f8118e2648.zip) and open the extracted folder before running these commands. This page presents the study. The original public commit preserves the full implementation.
+Run these commands from the root of this repository. Fresh downloads can change the sample and results.
 
 ```bash
 pip install -r requirements.txt
